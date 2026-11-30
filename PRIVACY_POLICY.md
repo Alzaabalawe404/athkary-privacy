@@ -40,4 +40,3 @@ Any updates will be posted here with a new "Last Updated" date.
 ## 10. Contact
 If you have questions about this Privacy Policy, contact us at:
 - **Email:** athkary.support@gmail.com
-- **WhatsApp:** https://wa.me/201062421708
